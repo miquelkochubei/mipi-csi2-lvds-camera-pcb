@@ -26,7 +26,16 @@ The Artix-7 can't receive the camera's MIPI D-PHY signals directly. An MC20901 c
 
 ### High-speed layout
 
-I chose a 7628 prepreg stack-up and used it to calculate 100Ω differential pairs for the MIPI and LVDS lines. Both inner layers are solid ground. All lanes are length-matched, and the meanders near the Pmod headers make up the difference.
+I chose a 7628 prepreg stack-up and set the gap of the differential pairs to 0.15 mm. The manufacturer's impedance calculator then gave the trace width for 100Ω. Both inner layers are solid ground. All lanes are length-matched, and the meanders near the Pmod headers make up the difference.
+
+| Parameter | Value |
+|---|---|
+| Stack-up | JLC04161H-7628, 1.6 mm |
+| Prepreg to the ground layer | 7628, 0.21 mm |
+| Pair type | Edge-coupled, not coplanar |
+| Target impedance | 100Ω differential |
+| Gap | 0.15 mm |
+| Trace width | 0.1826 mm |
 
 ### Power
 
