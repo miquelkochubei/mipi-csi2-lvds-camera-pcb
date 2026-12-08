@@ -22,7 +22,7 @@ Full schematic: [Diploma_Project_Camera_Module_REV1.pdf](Diploma_Project_Camera_
 
 ### MIPI to LVDS
 
-The Artix-7 can't receive the camera's MIPI D-PHY signals directly. An MC20901 converts the clock and the two data lanes to LVDS, which go to the FPGA through Pmod JB and JC.
+The Artix-7 can't receive the camera's MIPI CSI-2 signals directly. An MC20901 converts the clock and the two data lanes to LVDS, which go to the FPGA through Pmod JB and JC.
 
 ### High-speed layout
 
