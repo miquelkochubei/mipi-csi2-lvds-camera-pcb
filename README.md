@@ -4,11 +4,13 @@ I designed this four-layer PCB in KiCad to connect a Raspberry Pi Camera Module 
 
 **Status** · REV2 has been manufactured and the surface-mount components are assembled.
 
-## REV2 hardware
+## Assembled Boards
 
-| Camera side | FPGA side |
-| --- | --- |
-| <img src="images/imx708-camera-side.png" alt="REV2 PCB showing the camera connector and mounting holes" width="420"> | <img src="images/imx708-fpga-side.png" alt="REV2 PCB showing the MC20901 and two Pmod header footprints" width="420"> |
+Both sides of REV2 as delivered by the assembly house, before the camera module and Pmod headers were installed.
+
+<img src="images/imx708-camera-side.png" alt="Camera side of the assembled REV2 PCB" width="600">
+
+<img src="images/imx708-fpga-side.png" alt="FPGA side of the assembled REV2 PCB" width="600">
 
 Full schematic: [Diploma_Project_Camera_Module_REV2](Diploma_Project_Camera_Module_REV2.pdf)
 
